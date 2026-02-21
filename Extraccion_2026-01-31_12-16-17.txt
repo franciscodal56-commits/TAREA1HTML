@@ -1,0 +1,6 @@
+COMPROBANTE DE MOVIMIENTO
+Tipo: Extraccion
+Fecha: 2026-01-31_12-16-17
+Monto: $2000.00
+Saldo anterior: $17000.00
+Saldo nuevo: $15000.00

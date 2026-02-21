@@ -1,0 +1,33 @@
+<style>
+ol{
+    list-style-type: square;
+    list-style-type: none;
+    counter-reset: item;
+}
+li{
+    position:relative;
+    padding-left: 2em;
+}
+li::before{
+    content: counter(item);
+    counter-increment: item;
+    position: absolute;
+    left: 0;
+    color:blue;
+    font-weight: bold;
+}
+</style>
+
+<h1>
+    Lista de artistas Francisco Javier Davila
+</h1>
+
+<ol>
+    
+    <li><a href="https://greenday.com/" target="_blank">greenday</a></li>
+    <li><a href="https://es.wikipedia.org/wiki/Adele" target="_parent">Adele</a></li>
+    <li><a href="https://www.twentyonepilots.com/" target="_self"></a>TweentyOnePilots</li>
+    <li><a href="https://badbunny.pro/" target="_top" >BadBunny</a></li>
+    <li><a href="https://www.blink182.com/">blink182</a></li>
+
+</ol>

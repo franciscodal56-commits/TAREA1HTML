@@ -1,0 +1,6 @@
+COMPROBANTE DE MOVIMIENTO
+Tipo: Deposito
+Fecha: 2026-01-31_12-48-54
+Monto: $18500.00
+Saldo anterior: $5000.00
+Saldo nuevo: $23500.00

@@ -1,0 +1,6 @@
+COMPROBANTE DE MOVIMIENTO
+Tipo: Transferencia
+Fecha: 2026-01-31_12-49-28
+Monto: $2450.00
+Saldo anterior: $23500.00
+Saldo nuevo: $21050.00

@@ -1,0 +1,4 @@
+Primera línea del archivo
+Segunda línea
+Tercera línea
+HOLA A TODOS
